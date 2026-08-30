@@ -26,9 +26,20 @@ Impeccable's "AI tells" and Taste Skill (see [resources](../resources.md)).
 - Everything fading/sliding in on scroll. Animate with intent (see [04](04-motion.md)).
 - Status-chip and badge overload; spinners where a state label would be clearer.
 
+## Copy (writing tells)
+- **Negation framing: "it's not X, it's Y", "X, not Y", "not just X".** The single clearest sign of
+  vibe-coded copy. **Never use it.** Say what the thing IS, directly and positively.
+  - "compiled, not scripted" → "compiled native code"
+  - "One integrated system. Not a set of packages." → "One integrated system, from kernel to desktop."
+  - "privacy is built in, not added later" → "privacy is built into the base"
+  - "Proven, not promised" → "Proven before it ships"
+- Vague **headlines and CTAs** ("Get started", "Learn more", "Elevate your workflow"). Be specific
+  to the product ("Install the arsenal", "Boot the live ISO").
+- Hype adjectives with no substance ("seamless", "powerful", "cutting-edge", "robust", "elevate").
+- Em-dashes as a default connector; the triple "no X, no Y, no Z" cadence.
+
 ## Layout & content
 - Over-dense forms and tables (too many fields, no grouping, no breathing room).
-- Vague **headlines and CTAs** ("Get started", "Learn more", "Elevate your workflow").
 - Emoji as section bullets; decorative icons that carry no meaning.
 - Perfectly even three-column "feature grids" with a lucide icon + two lines, times three.
 - Fake social proof / placeholder logos presented as real.
