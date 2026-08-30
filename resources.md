@@ -1,0 +1,37 @@
+# Resources
+
+The public design-for-AI resources this skill set synthesizes. Read the source when you lean on a
+skill; credit it. Our `skills/` are our own actionable distillation, not copies.
+
+## DESIGN.md methodology & catalogs
+- **awesome-design-md** — https://github.com/VoltAgent/awesome-design-md
+  A curated collection of `DESIGN.md` files extracted from real, developer-focused websites (Stripe,
+  Linear, Vercel, Raycast, and dozens more). Drop one in a project and an agent builds UI consistent
+  with that design language. The concept (`DESIGN.md`) originates with Google Stitch.
+- **getdesign.md** — https://getdesign.md/
+  A catalog of 550+ analyzed design systems, plus a service to generate a custom `DESIGN.md` for any
+  site — colors, type, spacing, components, and the reasoning behind them, formatted for AI agents.
+  → feeds [`skills/01-design-md.md`](skills/01-design-md.md).
+
+## Taste / anti-slop frameworks
+- **Taste Skill** — https://www.tasteskill.dev/
+  An open-source framework that keeps agents from shipping generic frontends: brief inference,
+  design-system mapping, dark-mode-by-default, audit-first redesigns, and a pre-flight checklist.
+  "Less slop, designs pop." → feeds [`skills/02-taste.md`](skills/02-taste.md).
+- **Impeccable** — https://impeccable.style/
+  A shared design vocabulary + quality gates for AI UI. Commands like `/polish`, `/typeset`,
+  `/distill`, `/audit`, `/detect`, and a detector for ~59 categories of "AI tells" (italic serif,
+  glassmorphism, nested cards, AI-beige palettes, pulsing animations, vague CTAs …).
+  → feeds [`skills/02-taste.md`](skills/02-taste.md) and [`skills/03-anti-slop.md`](skills/03-anti-slop.md).
+
+## Motion
+- **Emil Kowalski — Skill** — https://emilkowal.ski/skill
+  Animation and interaction craft: find the few places motion helps (and what *not* to animate),
+  choose the right curve/duration/property, build and compare variants live, and audit existing
+  motion. Apple's fluid-motion principles adapted for the web.
+  → feeds [`skills/04-motion.md`](skills/04-motion.md).
+
+## Testing
+- **Playwright** — https://playwright.dev
+  Browser automation we use to render, screenshot, and assert that the built page matches the
+  design at mobile and desktop widths. → feeds [`skills/05-testing-playwright.md`](skills/05-testing-playwright.md).
