@@ -35,3 +35,11 @@ skill; credit it. Our `skills/` are our own actionable distillation, not copies.
 - **Playwright** — https://playwright.dev
   Browser automation we use to render, screenshot, and assert that the built page matches the
   design at mobile and desktop widths. → feeds [`skills/05-testing-playwright.md`](skills/05-testing-playwright.md).
+
+## taste-skill (vendored, 2026-09-01)
+Leonxlnx/taste-skill is vendored at `vendor/taste-skill/` (skills + attribution;
+heavy example binaries omitted). Use `skills/brutalist-skill/SKILL.md` for the
+Industrial Brutalism / Tactical Telemetry system driving the 0xb0rn3 portfolio:
+dark substrate `#0A0A0A`, ONE accent, monospace telemetry, 0 border-radius,
+razor `grid; gap:1px` dividers, ASCII framing, scanlines + grain, macro clamp()
+headers with tight negative tracking. Bennie's site is exempt (its own identity).
