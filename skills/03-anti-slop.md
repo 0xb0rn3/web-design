@@ -5,6 +5,12 @@ find (unless the brief genuinely calls for it and the `DESIGN.md` commits to it)
 Impeccable's "AI tells" and Taste Skill (see [resources](../resources.md)).
 
 ## Color
+- **Purple/indigo (and blue) gradients.** The single strongest 2025 tell of an AI-generated page.
+  Models trained on Linear/Vercel/Notion marketing reach for purple-to-indigo whenever asked for
+  something "modern/technical." If the palette wasn't chosen from the brand, it reads as vibe-coded.
+  **ArxOS/Stingray stance:** gold `#e8702a` is the ONLY accent; never ship a purple/blue gradient.
+- **Neon full-saturation palettes** (electric blue + hot pink + acid green, all at 100%, none doing a
+  job). Establish hierarchy: one dominant, one accent, one neutral. Kill competing voices.
 - **"AI beige"** and muddy neutral palettes with no point of view. Commit to a real palette.
 - Accent used as decoration everywhere instead of for emphasis/action only.
 - Contrast that fails AA in one theme. Check both.
@@ -12,19 +18,31 @@ Impeccable's "AI tells" and Taste Skill (see [resources](../resources.md)).
 ## Type
 - Decorative **italic serif** headings dropped in for "elegance" with no typographic reason.
 - Too many families/weights. Usually one display + one body (+ mono for data) is enough.
-- No modular scale — sizes picked ad hoc. Use the scale in `DESIGN.md`.
+- No modular scale, sizes picked ad hoc. Use the scale in `DESIGN.md`.
 
 ## Surfaces & effects
-- **Glassmorphism** and heavy blur as a default veneer.
+- **Glassmorphism as a default veneer:** the glass-card + gradient background + 1px light border
+  combo is a named AI tell. It is allowed ONLY when the brief commits to it (our app chrome does) and
+  the glass reads from gradient + highlight + border doing real work, never blur-for-blur's-sake.
+- **Aurora / radial-bloom glows in dark mode** that serve no function and just sit behind content are
+  a tell. **Our stance:** the aurora ground is permitted but must be subtle, single-accent (gold, not
+  rainbow), and never compete with content; build depth mainly from typography, contrast, and layered
+  surfaces, not the glow.
+- **Default shadcn/Radix/Tailwind components used exactly as they ship**, rounded corners on
+  everything, the centered-hero-plus-three-cards layout. Restyle to the brand or it reads generic.
 - **Nested cards** (a card inside a card inside a card). Flatten; use spacing and dividers.
 - Generic, uniform **drop shadows** on everything. Pick one restrained elevation language.
-- **Side-tab borders** / random accent strips added for visual interest.
+- **Side-tab borders / multicolored accent strips:** a different-colored vertical bar per block is
+  color chaos with no hierarchy. One strategic accent across the whole UI.
 - Gradients that exist only to fill space.
 
 ## Motion
 - **Pulsing** animations and perpetual "breathing" elements.
 - Everything fading/sliding in on scroll. Animate with intent (see [04](04-motion.md)).
 - Status-chip and badge overload; spinners where a state label would be clearer.
+- **Meaningless status dots:** colored circles scattered around that map to no real state or action.
+  Every dot must map to a defined state (green ok / amber busy / grey off) and, where ambiguous, carry
+  a text label. A dot that is decoration is a tell.
 
 ## Copy (writing tells)
 - **Negation framing: "it's not X, it's Y", "X, not Y", "not just X".** The single clearest sign of
@@ -52,3 +70,17 @@ generic lines.
 ## Gate
 Treat this as a hard gate in the workflow. A page that still has three or more tells from this list
 is not done.
+
+## 2025 field update (sources)
+Refreshed 2026-09-01 against current commentary on the "vibecoded" look. The community consensus on
+the top tells, most-cited first: purple/indigo-to-blue gradients; default shadcn/Tailwind components
+used as-is with rounded-everything; the centered-hero + three-cards layout; gradient hero text; emoji
+as icons; dark-mode aurora/bloom glows and glassmorphism used as veneer; neon full-saturation
+palettes; nested cards; multicolored accent bars; and meaningless status dots. The through-line: the
+look is generic because it was never chosen. Pick color, type, layout, and motion from the brand and
+the user's need, and make every effect do a job.
+Sources: The Fountain Institute, "7 signs a UI has been vibe coded"
+(https://www.thefountaininstitute.com/blog/signs-vibe-coded-ui); Kai Ni, "Why AI-generated sites
+favour blue/purple gradients"
+(https://medium.com/@kai.ni/design-observation-why-do-ai-generated-websites-always-favour-blue-purple-gradients-ea91bf038d4c);
+JCarterJohnson/vibecoded-design-tells (Reddit-mined, https://github.com/JCarterJohnson/vibecoded-design-tells).
