@@ -33,7 +33,7 @@ the design.
 | 03 | [Anti-slop audit](skills/03-anti-slop.md) | The AI "tells" to detect and remove before shipping |
 | 04 | [Motion & interaction](skills/04-motion.md) | Deciding what to animate, and how, so motion feels intentional |
 | 05 | [Testing with Playwright](skills/05-testing-playwright.md) | Proving the built page matches the design, responsively |
-| 06 | [Compliance](skills/06-compliance.md) | Legal, SEO & accessibility baseline every published site carries |
+| 06 | [Compliance](skills/06-compliance.md) | Legal, SEO, performance & accessibility baseline every published site carries |
 
 ## Layout
 

@@ -1,4 +1,4 @@
-# 06 — Legal, SEO & accessibility compliance
+# 06 — Legal, SEO, performance & accessibility compliance
 
 Every site we ship carries the same baseline so it is safe to publish and easy to find. Apply what is
 **relevant to the site in front of you** — do not bolt on items that do not fit (a free informational
@@ -6,10 +6,19 @@ site does not need a real refund flow; a static site with no forms needs no form
 relevant subset, and when in doubt, add the honest version rather than nothing.
 
 ## Ground rules (non-negotiable)
-- **We are not lawyers.** Policy pages are solid templates, not legal advice. Anything that depends on
-  the operator's real legal facts — legal entity name, country/jurisdiction, registered address — is a
-  **flagged placeholder** (`<span class="ph">[COUNTRY / JURISDICTION]</span>`), never invented. Tell the
-  owner exactly which placeholders to fill and to get a lawyer's review before relying on the pages.
+- **We are not lawyers.** Policy pages are solid templates, not legal advice; suggest a lawyer's review
+  before the owner relies on them. Match the pages to what the operator actually is:
+  - **A free/open-source project or a personal site that is not a registered company** has no legal
+    entity to name and no place of business. Do **not** add "[legal entity name]" or
+    "[country / jurisdiction]" placeholders, and do not ship a raw bracket placeholder to a site that
+    does not need one. Attribute the pages to the project or person by name (for example "the ArxOS
+    project, published under the Stingray Labs brand" or "0xb0rn3, an independent researcher"), state the
+    domain is only a name, and replace the governing-law clause with a neutral line: these terms do not
+    limit the user's mandatory local consumer / data-protection rights.
+  - **A real registered company** is the only case that names a legal entity and jurisdiction. Only then
+    use a flagged `<span class="ph">[LEGAL ENTITY NAME]</span>` placeholder for facts you must not invent,
+    and tell the owner exactly which to fill.
+  Never invent a company name, address, or jurisdiction.
 - **Verify, don't assume.** Before claiming "no cookies" / "HTTPS enforced" / a page is live, observe it
   in the real renderer: `curl -sI` the live URL for `Set-Cookie` and the http→https 301, and `curl` the
   deployed page to confirm the text shipped. A static read of the source is not verification.
@@ -26,7 +35,8 @@ relevant subset, and when in doubt, add the honest version rather than nothing.
   rights (GDPR-style, which apply by the *user's* location wherever the business sits), retention, contact.
 - **Terms & Conditions** — "as is" no-warranty, limitation of liability, acceptable/lawful-use clause
   (mandatory for any security/offensive-tooling site: tools are for systems you own or are authorised in
-  writing to test), third-party-link disclaimer, IP/licence note, governing law (placeholder).
+  writing to test), third-party-link disclaimer, IP/licence note. Governing law: name it only for a
+  registered company; for a project or personal site use a neutral line and assert no jurisdiction.
 - **Cookie Policy** — if the site sets no cookies, say so plainly and state that no consent banner is
   required (no non-essential cookies). Only add a consent banner when non-essential cookies actually exist.
 - **Refund Policy** — only a real one if something is sold. For free software / free sites: a short honest
@@ -38,10 +48,10 @@ relevant subset, and when in doubt, add the honest version rather than nothing.
 When the site genuinely runs no analytics, sets no cookies, keeps no accounts, and ships no AI, say it
 loudly and consistently on the privacy + cookie pages, e.g.:
 > We do not, in any shape or form, collect any user data. No analytics, no cookies of our own, no
-> tracking, no profiling, no age verification or identity checks — and no AI of any kind.
+> tracking, no profiling, no age verification or identity checks, and no AI of any kind.
 Before publishing that claim, **remove any real tracker** you find so the words are true. A ".uk" (or any)
-domain does not imply the business operates there; state the real jurisdiction (placeholder) and note the
-domain is only a name.
+domain does not imply the operator is based there; say the domain is only a name. For a project or personal
+site do not assert any jurisdiction at all (see the ground rule); only a registered company names one.
 
 ## SEO / technical baseline (apply what's relevant)
 - One `<h1>` per page · unique `<title>` · a real `<meta name="description">` per page.
@@ -62,6 +72,36 @@ domain is only a name.
   make them keyboard-friendly with associated `<label>`s and accessible error messages.
 - `prefers-reduced-motion` respected (see 04-motion.md).
 - Only use real, licensed/owned images; confirm image copyright before shipping.
+
+## Performance (pick what a static site can actually use)
+Most "web performance checklists" are written for a dynamic app + database + API stack. A static site on
+GitHub Pages / Cloudflare Pages behind a CDN cannot use most of them, and bolting them on is noise. Apply
+only the items that touch static delivery.
+
+**Applies to our static sites:**
+- **Compress images.** No multi-MB asset. A full-res logo used as `rel="icon"` is a common 1-3 MB
+  every-page mistake: resize to ~180px and it drops ~95%. Add `loading="lazy"` to every heavy and
+  below-the-fold image; keep the header logo eager. Prefer WebP for screenshots.
+- **Defer non-critical scripts.** `defer` on external `<script src>`, kept at body-end. Decorative
+  canvas/animation scripts are always deferrable.
+- **Remove unused / duplicate dependencies.** A page loading the same library twice, or a whole icon-font
+  CSS for three glyphs, is dead weight. De-dupe and drop what is unused.
+- **Preconnect the CDNs the page uses.** `rel="preconnect"` to each render-blocking origin the page
+  actually references (`fonts.googleapis.com` + `fonts.gstatic.com crossorigin`, the icon/JS CDN). Only
+  the origins that page uses; an unused preconnect wastes a connection.
+- **CDN + edge caching.** Already covered by Cloudflare. On **Cloudflare Pages** ship a `_headers` file:
+  long cache for images/css/js, `max-age=0, must-revalidate` for HTML, plus security headers
+  (`X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options`, `Permissions-Policy`). On **GitHub
+  Pages** `_headers` is ignored; caching and headers are a Cloudflare dashboard rule, so flag it rather
+  than shipping a dead file.
+- **Minify.** Optional; Cloudflare can minify at the edge. Hand-minifying tiny inline CSS/JS is low value.
+- **Lighthouse audit.** Run it against the deployed URL as the exit check when a headless browser is
+  available; otherwise do the manual pass above and say the audit was not run.
+
+**Does NOT apply to a static site (do not fake these):** cache / paginate / index a database, N+1
+queries, DB connection pooling, server-side query caching, load balancer, cache or compress API
+responses/payloads, loading skeletons (no async data), framework re-render tuning, and code-splitting
+(only if a real JS bundle exists). Say "N/A, static site" rather than inventing an implementation.
 
 ## Verification (the exit proof)
 Deploy, then curl the **live** site: policy pages return 200, robots.txt + sitemap.xml return 200, the
