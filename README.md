@@ -19,8 +19,9 @@ the design.
    skill for the phase you are in.
 3. Author or update the project's `DESIGN.md` from [`templates/DESIGN.md`](templates/DESIGN.md)
    — the single source of truth for tokens, type, color, spacing, motion, and components.
-4. Before shipping, run the anti-slop audit ([`skills/03-anti-slop.md`](skills/03-anti-slop.md))
-   and the Playwright checks ([`skills/05-testing-playwright.md`](skills/05-testing-playwright.md)).
+4. Before shipping, run the anti-slop audit ([`skills/03-anti-slop.md`](skills/03-anti-slop.md)),
+   the Playwright checks ([`skills/05-testing-playwright.md`](skills/05-testing-playwright.md)), and the
+   compliance baseline ([`skills/06-compliance.md`](skills/06-compliance.md)) for anything published.
 
 ## The skills
 
@@ -32,6 +33,7 @@ the design.
 | 03 | [Anti-slop audit](skills/03-anti-slop.md) | The AI "tells" to detect and remove before shipping |
 | 04 | [Motion & interaction](skills/04-motion.md) | Deciding what to animate, and how, so motion feels intentional |
 | 05 | [Testing with Playwright](skills/05-testing-playwright.md) | Proving the built page matches the design, responsively |
+| 06 | [Compliance](skills/06-compliance.md) | Legal, SEO & accessibility baseline every published site carries |
 
 ## Layout
 
