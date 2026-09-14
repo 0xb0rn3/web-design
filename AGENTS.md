@@ -33,6 +33,11 @@ file; if a value is not a token there, it does not ship.
    mobile + desktop widths and the Playwright checks pass. See
    [`skills/05-testing-playwright.md`](skills/05-testing-playwright.md). A static read of the code
    is not proof.
+7. **Ship it safe and findable.** Every published site carries the legal, SEO, and accessibility
+   baseline that applies to it — policy pages, robots/sitemap, canonical/schema, honest copy (no fake
+   reviews, no unsupported claims), data minimalism, and accessible keyboard-friendly markup. Apply the
+   relevant subset, flag legal facts as placeholders (we are not lawyers), and verify on the live URL.
+   See [`skills/06-compliance.md`](skills/06-compliance.md).
 
 ## The loop (from skills/00-workflow.md)
 
