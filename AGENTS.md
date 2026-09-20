@@ -39,12 +39,14 @@ file; if a value is not a token there, it does not ship.
    relevant subset, flag legal facts as placeholders (we are not lawyers), and verify on the live URL.
    See [`skills/06-compliance.md`](skills/06-compliance.md).
 
-8. **House rules are binding.** The owner keeps a standing ban list and a required SEO / legal /
-   performance baseline, plus a fixed three-step build order (polish the existing UI, pull vetted
-   components from the 21st.dev MCP set, then gate on the Vercel Web Interface Guidelines). Read it
-   before designing anything and check your output against the ban list before shipping. Where a
-   house rule and a project's `DESIGN.md` token disagree, stop and get a decision instead of picking
-   one silently. See [`skills/07-house-rules.md`](skills/07-house-rules.md).
+8. **The master directive is the source of truth.** [`skills/07-house-rules.md`](skills/07-house-rules.md)
+   is the owner's binding directive and outranks every other file here, including this one. Read it
+   before designing anything. Two rules in it change how you work everywhere else: classify each
+   recommendation REQUIRED / RECOMMENDED / CONDITIONAL / NOT APPLICABLE against the project's real
+   architecture before acting (never add a database, load balancer, server cache or API cache to a
+   static site), and never claim anything is verified, deployed, indexed, audited or legally
+   approved without evidence. Its conflict order puts security, correctness, accessibility and
+   privacy above visual preference, so an aesthetic rule never wins against usability.
 
 ## The loop (from skills/00-workflow.md)
 
