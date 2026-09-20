@@ -39,6 +39,13 @@ file; if a value is not a token there, it does not ship.
    relevant subset, flag legal facts as placeholders (we are not lawyers), and verify on the live URL.
    See [`skills/06-compliance.md`](skills/06-compliance.md).
 
+8. **House rules are binding.** The owner keeps a standing ban list and a required SEO / legal /
+   performance baseline, plus a fixed three-step build order (polish the existing UI, pull vetted
+   components from the 21st.dev MCP set, then gate on the Vercel Web Interface Guidelines). Read it
+   before designing anything and check your output against the ban list before shipping. Where a
+   house rule and a project's `DESIGN.md` token disagree, stop and get a decision instead of picking
+   one silently. See [`skills/07-house-rules.md`](skills/07-house-rules.md).
+
 ## The loop (from skills/00-workflow.md)
 
 ```
