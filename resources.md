@@ -43,3 +43,10 @@ Industrial Brutalism / Tactical Telemetry system driving the 0xb0rn3 portfolio:
 dark substrate `#0A0A0A`, ONE accent, monospace telemetry, 0 border-radius,
 razor `grid; gap:1px` dividers, ASCII framing, scanlines + grain, macro clamp()
 headers with tight negative tracking. Bennie's site is exempt (its own identity).
+
+## ui-skills.com (2026-09-21)
+Design-engineering skills catalog (CLI + MCP + contributor library). Source for
+`skills/08-craft.md`: aspect-ratio to prevent layout shift, match nested border
+radius, 44px touch targets, text-balance/text-pretty, tabular-nums for data,
+Disney's 12 principles applied restrained, press-scale feedback, focus-visible.
+The craft layer under the taste and motion skills.

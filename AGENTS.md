@@ -48,6 +48,13 @@ file; if a value is not a token there, it does not ship.
    approved without evidence. Its conflict order puts security, correctness, accessibility and
    privacy above visual preference, so an aesthetic rule never wins against usability.
 
+9. **Ship the craft, not just the layout.** [`skills/08-craft.md`](skills/08-craft.md) is the
+   design-engineering detail pass (from ui-skills.com): reserve space with `aspect-ratio`, match
+   nested radius, 44px targets, `text-wrap: balance`/`pretty`, `tabular-nums` on data, an `:active`
+   press state and a `:focus-visible` ring on every control, and an inline SVG sprite over an
+   icon-font CDN. Run it after anti-slop, prove it in the browser. It is what makes a page read as
+   built rather than templated.
+
 ## The loop (from skills/00-workflow.md)
 
 ```
