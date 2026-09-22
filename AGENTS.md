@@ -55,6 +55,17 @@ file; if a value is not a token there, it does not ship.
    icon-font CDN. Run it after anti-slop, prove it in the browser. It is what makes a page read as
    built rather than templated.
 
+10. **Harden what handles accounts, data, or money.** [`skills/09-app-hardening.md`](skills/09-app-hardening.md)
+   covers the surfaces where a mistake stops being a design problem and becomes someone else's data
+   or someone else's bill: session in an `HttpOnly` cookie rather than `localStorage`, authorization
+   re-checked server-side per record, TOTP before SMS, auth rate limits keyed on IP *and* account
+   without leaking which accounts exist, length-plus-breach-check passwords instead of composition
+   rules, default-deny RLS with no public read on user tables, budget controls that pause compute
+   rather than email you, and SMS consent before a single message. Apply it by 07 §0 classification:
+   a static site has no login and no tables, so most of it is NOT APPLICABLE, and adding a backend to
+   satisfy the list is the error rather than the fix. It changes nothing in 07 §3 about components,
+   stacks or motion.
+
 ## The loop (from skills/00-workflow.md)
 
 ```
