@@ -29,11 +29,12 @@ This private reference contains plain-Markdown skills, a DESIGN.md methodology, 
 | 09 | App hardening | Security for accounts, data and money, when applicable |
 | 10 | Art direction & originality | Distinctive product-specific visual language |
 | 11 | Visual AI-tell detection | Current scanners, evidence quality, privacy and false positives |
+| 12 | High-craft micro-interactions | Ten optional spring-driven interaction patterns, implementation guidance and fallbacks |
 
 ## Repository structure
 
     AGENTS.md                  agent contract (read first)
-    skills/                    numbered design and engineering skills (00–11)
+    skills/                    numbered design and engineering skills (00–12)
     templates/DESIGN.md        starter design-system document
     resources.md               credited source catalogue
     examples/arxos/            worked application of the system

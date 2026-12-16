@@ -43,7 +43,7 @@ Run [03](03-anti-slop.md) and [08](08-craft.md). Remove unexamined defaults, rep
 
 ## 8. Motion pass
 
-Apply [04](04-motion.md): animate only what helps communicate state, navigation, feedback or a purposeful focal moment. Respect prefers-reduced-motion.
+Apply [04](04-motion.md) and consult [12](12-high-craft-microinteractions.md) for the ten high-craft patterns. Select only patterns justified by the product and interaction; do not implement all ten indiscriminately. Use spring physics where physical feedback or continuity benefits, respect prefers-reduced-motion, and preserve keyboard, touch and no-motion operation.
 
 ## 9. Prove it
 
