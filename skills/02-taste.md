@@ -1,42 +1,51 @@
 # 02 · Taste & brief inference
 
-Taste is mostly **inference plus restraint**. The generic look comes from skipping the thinking,
-not from a lack of effects. Synthesized from Taste Skill and Impeccable (see [resources](../resources.md)).
+Taste is **context, research, visual decisions and restraint**. Generic output usually comes from leaving major choices unspecified, then repeating the most common layout, type and palette patterns. The goal is a product-specific visual language, not a fashionable style. Synthesized from Taste Skill, Impeccable and the art-direction references in [resources](../resources.md).
 
 ## Infer the brief first
-Read the context before designing. From the request, the code, and the brand, decide:
-- **Industry & audience** — a security tool, a bank, a kids' app, and an editorial site want
-  different type, density, and color temperature.
-- **The page's job** — and design to it:
-  - **Persuade** (landing/marketing): a clear narrative, strong hero, one primary CTA, generous space.
-  - **Operate** (app/dashboard): density, scannability, fast affordances, muted chrome.
-  - **Read** (docs/content): measure ~60–75ch, calm type scale, quiet UI.
-- **Mood** — pick one adjective set and commit; do not hedge between three styles.
+
+Read the context before designing. From the request, the code, the product and the brand, decide:
+- **Industry and audience** — a security tool, a bank, a children's app and an editorial site have different information needs, trust signals, type, density and color temperature.
+- **Use context** — device, environment, lighting, time, attention, accessibility and frequency of use.
+- **Page job** — persuade, operate or read.
+  - **Persuade:** a clear argument, credible product evidence and a next action.
+  - **Operate:** hierarchy, scannability, precise states, safe affordances and useful density.
+  - **Read:** comfortable measure, calm type hierarchy, legible diagrams and quiet navigation.
+- **Product truth** — what the product really does, what makes it distinct and what should be shown.
+- **Mood** — choose a focused emotional register and commit; do not stack unrelated fashionable adjectives.
+
+## Develop a visual thesis
+
+Write one sentence that makes a specific claim about how this product should look and why. Use it to judge typography, imagery, color, layout and motion. "Precise field instrument for technicians working outdoors" is useful; "modern, clean and premium" is not.
+
+For major work, compare three different directions. Change composition and visual grammar, not just hue or font. Study relevant visual references from outside software too: editorial spreads, architecture, industrial design, maps, film titles, signage, packaging and physical tools. Take one lesson from a reference; do not copy its whole screen or identity.
+
+See [10 · Art direction & originality](10-art-direction-originality.md) for the method.
 
 ## Commit to a system
-Choose the design system deliberately (Material, Fluent, Carbon, Polaris, shadcn, Tailwind, or
-native CSS) based on the requirements — not whichever is default. Then use it fully.
 
-## Dark mode is not an afterthought
-Dual-mode by default. Design both; keep contrast and hierarchy **parity** across themes. A dark
-theme is not "the light theme with inverted colors" — re-tune surfaces and elevation.
+Choose the design system deliberately (Material, Fluent, Carbon, Polaris, shadcn, Tailwind or native CSS) based on requirements, architecture and team capability. A system is a set of primitives, not a substitute for art direction. Adapt defaults to the project's documented identity.
+
+## Color and theme
+
+Choose colors from brand, audience and environment, not from avoidance lists. Dark and light modes should both be first-class when the product requires them; retain contrast and hierarchy parity. A dark theme is not simply the light theme inverted. A product may intentionally be single-theme if that suits its context.
 
 ## Redesigning something that exists
-Audit first. List what already works and **preserve** it. Modernize with explicit, named moves
-(tighten spacing scale, unify radii, replace the shadow language), not a wholesale overwrite that
-throws away hard-won conventions.
 
-## Hierarchy over decoration
-- Establish structure with **layout, type scale, and spacing** before reaching for color or effects.
-- One clear focal point per view; one primary action.
-- Reduce: every element earns its place or is cut. Density in forms and tables should be *lower*
-  than the AI default — room to breathe reads as considered.
+Audit first. Name what already works and preserve it. Modernize with explicit, meaningful moves: refine the spacing scale, correct typography, unify component states, improve content density, fix image crops or repair hierarchy. Do not replace an established identity with a generic minimalist, cream-editorial, brutalist or SaaS style simply because it is currently popular.
 
-## Copy is design
-Vague headlines and CTAs are a tell. Write specific, direct language ("Install the arsenal", not
-"Get started"). The words carry as much of the design as the pixels.
+## Hierarchy and composition before decoration
 
-## Pre-flight
-Before you call it done, verify completeness against the brief and the checklist in
-[03-anti-slop.md](03-anti-slop.md). Inference-driven, structurally coherent, and unmistakably
-*this* product.
+- Establish structure with layout, type scale, spacing and content order before reaching for effects.
+- Give each view one clear focal point and a useful next action.
+- Let content decide the shape: a comparison, map, timeline, product image, technical specification and narrative need not share a card template.
+- Vary density and rhythm where meaning requires it. Do not make every section identical or add random asymmetry for novelty.
+- Every element earns its place. Remove decorative elements that do not communicate, orient, explain or make interaction clearer.
+
+## Copy and imagery are design
+
+Use specific product facts, genuine examples and direct language. Use real product screenshots, licensed photography, meaningful diagrams or original artwork. Never fabricate customer proof, metrics, product UI or physical results. Keep source credits, licenses and required disclosures.
+
+## Before shipping
+
+Review [03 · Anti-slop](03-anti-slop.md), [10 · Art direction](10-art-direction-originality.md), [11 · Visual detector guidance](11-visual-ai-tell-detection.md) when useful, and the actual rendered screenshots. The goal is recognizable, coherent and usable product design, not an artificially low detector score.
