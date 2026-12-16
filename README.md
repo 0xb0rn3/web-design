@@ -1,51 +1,51 @@
 # web-design
 
-The canonical **web design skill set** for all of our sites and web UI work. Every agent
-(Claude Code, Cursor, v0, and our own) reads this repo before designing or building any web
-page, so our output looks intentional and consistent, never templated "AI slop."
+The canonical **web design skill set** for all of our sites and web UI work. Every agent (Claude Code, Cursor, v0 and our own) reads this repo before designing or building a page, so the result is specific to the product rather than an interchangeable template.
 
-It is a private reference: skills as plain Markdown (the format LLMs read best), a `DESIGN.md`
-methodology, a synthesis of the best public design-for-AI resources (linked + credited in
-[`resources.md`](resources.md)), and a Playwright harness to test that what shipped matches
-the design.
-
-> Start point: we apply this to the **ArxOS website** first ([`examples/arxos`](examples/arxos)),
-> then everything else.
+This private reference contains plain-Markdown skills, a DESIGN.md methodology, a credited synthesis of public design and craft resources, and a Playwright harness to test what actually shipped.
 
 ## How an agent uses this repo
 
-1. Read [`AGENTS.md`](AGENTS.md) — the one-page contract for any web-design task.
-2. Work the workflow in [`skills/00-workflow.md`](skills/00-workflow.md), pulling the specific
-   skill for the phase you are in.
-3. Author or update the project's `DESIGN.md` from [`templates/DESIGN.md`](templates/DESIGN.md)
-   — the single source of truth for tokens, type, color, spacing, motion, and components.
-4. Before shipping, run the anti-slop audit ([`skills/03-anti-slop.md`](skills/03-anti-slop.md)),
-   the Playwright checks ([`skills/05-testing-playwright.md`](skills/05-testing-playwright.md)), and the
-   compliance baseline ([`skills/06-compliance.md`](skills/06-compliance.md)) for anything published.
+1. Read AGENTS.md — the contract for every design and web-UI task.
+2. Follow skills/00-workflow.md, selecting the relevant skill for each phase.
+3. Write or update the project's DESIGN.md from templates/DESIGN.md. It is the source of truth for visual tokens and reasoning.
+4. For substantial design work, create a visual thesis and explore distinct directions with 10 · Art direction.
+5. Before shipping, review 03 · Anti-slop, 05 · Playwright, and the relevant 06 · Compliance checks.
+6. Use 11 · Detector guidance only when it adds useful evidence. It is a tool guide, not a requirement to install or run every scanner.
 
 ## The skills
 
 | # | Skill | Use it for |
-|---|-------|-----------|
-| 00 | [Workflow](skills/00-workflow.md) | The end-to-end order of operations for any web design task |
-| 01 | [DESIGN.md & tokens](skills/01-design-md.md) | Establishing the design system agents read |
-| 02 | [Taste & brief inference](skills/02-taste.md) | Reading context so the design fits the product, not a template |
-| 03 | [Anti-slop audit](skills/03-anti-slop.md) | The AI "tells" to detect and remove before shipping |
-| 04 | [Motion & interaction](skills/04-motion.md) | Deciding what to animate, and how, so motion feels intentional |
-| 05 | [Testing with Playwright](skills/05-testing-playwright.md) | Proving the built page matches the design, responsively |
-| 06 | [Compliance](skills/06-compliance.md) | Legal, SEO, performance & accessibility baseline every published site carries |
+|---|---|---|
+| 00 | Workflow | End-to-end order of operations |
+| 01 | DESIGN.md & tokens | The visual system agents implement |
+| 02 | Taste & brief inference | Product, audience and context before styling |
+| 03 | Anti-slop audit | Detecting generic defaults and incomplete output |
+| 04 | Motion & interaction | Meaningful animation and interaction |
+| 05 | Playwright testing | Responsive browser proof and regression checks |
+| 06 | Compliance | Legal, SEO, privacy, performance and accessibility |
+| 07 | House rules | Owner's master engineering directive |
+| 08 | Craft | Layout, type, interaction and implementation details |
+| 09 | App hardening | Security for accounts, data and money, when applicable |
+| 10 | Art direction & originality | Distinctive product-specific visual language |
+| 11 | Visual AI-tell detection | Current scanners, evidence quality, privacy and false positives |
 
-## Layout
+## Repository structure
 
-```
-AGENTS.md                  the agent contract (read first)
-skills/                    the design skills (00–05)
-templates/DESIGN.md        starter design-system doc to copy into a project
-resources.md               the source resources, linked + credited
-examples/arxos/            applying the skill set to the ArxOS site
-playwright.config.ts       Playwright config for the visual/interaction tests
-tests/                     the checks
-```
+    AGENTS.md                  agent contract (read first)
+    skills/                    numbered design and engineering skills (00–11)
+    templates/DESIGN.md        starter design-system document
+    resources.md               credited source catalogue
+    examples/arxos/            worked application of the system
+    playwright.config.ts       browser-test configuration
+    tests/                     design checks
+    vendor/taste-skill/        attributed upstream reference
 
-Maintained under **Stingray Labs**. Contributions: add a skill file, keep it Markdown, keep it
-actionable (rules an agent can follow), and credit any external source.
+## Principles
+
+- Design quality is not authorship detection. No heuristic can prove who made a page.
+- An isolated font, color, gradient, card or shadow is not automatically a tell. Repetition without product reasoning matters.
+- The catalog evolves. Retire weak or stale signals; do not expand a permanent ban list.
+- Keep product evidence, licensing, privacy and accessibility intact while refining style.
+
+Maintained under **Stingray Labs**. Add skills as actionable Markdown and credit external material. Do not vendor a third-party skill bundle without reviewing its license and scope.

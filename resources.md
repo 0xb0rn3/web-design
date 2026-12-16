@@ -1,52 +1,71 @@
 # Resources
 
-The public design-for-AI resources this skill set synthesizes. Read the source when you lean on a
-skill; credit it. Our `skills/` are our own actionable distillation, not copies.
+The public design-for-AI resources this skill set synthesizes. Read the source when you lean on a skill; credit it. Our skills are our own actionable distillation, not copies.
 
 ## DESIGN.md methodology & catalogs
 - **awesome-design-md** — https://github.com/VoltAgent/awesome-design-md
-  A curated collection of `DESIGN.md` files extracted from real, developer-focused websites (Stripe,
-  Linear, Vercel, Raycast, and dozens more). Drop one in a project and an agent builds UI consistent
-  with that design language. The concept (`DESIGN.md`) originates with Google Stitch.
+  A curated collection of DESIGN.md files extracted from real developer-focused websites (Stripe, Linear, Vercel, Raycast and others). Use references to learn structure, then author a product-specific system.
 - **getdesign.md** — https://getdesign.md/
-  A catalog of 550+ analyzed design systems, plus a service to generate a custom `DESIGN.md` for any
-  site — colors, type, spacing, components, and the reasoning behind them, formatted for AI agents.
-  → feeds [`skills/01-design-md.md`](skills/01-design-md.md).
+  A catalog of analyzed design systems and a service to generate a custom DESIGN.md.
+- **Google Stitch** — https://stitch.withgoogle.com/
+  Original product context for the DESIGN.md approach.
 
-## Taste / anti-slop frameworks
+## Taste, art direction & frontend quality
+- **Anthropic: Prompting for frontend aesthetics** — https://platform.claude.com/cookbook/coding-prompting-for-frontend-aesthetics
+  Guidance for making explicit decisions about typography, color, motion and backgrounds rather than asking for a vague "modern" page.
 - **Taste Skill** — https://www.tasteskill.dev/
-  An open-source framework that keeps agents from shipping generic frontends: brief inference,
-  design-system mapping, dark-mode-by-default, audit-first redesigns, and a pre-flight checklist.
-  "Less slop, designs pop." → feeds [`skills/02-taste.md`](skills/02-taste.md).
-- **Impeccable** — https://impeccable.style/
-  A shared design vocabulary + quality gates for AI UI. Commands like `/polish`, `/typeset`,
-  `/distill`, `/audit`, `/detect`, and a detector for ~59 categories of "AI tells" (italic serif,
-  glassmorphism, nested cards, AI-beige palettes, pulsing animations, vague CTAs …).
-  → feeds [`skills/02-taste.md`](skills/02-taste.md) and [`skills/03-anti-slop.md`](skills/03-anti-slop.md).
+  Brief inference, design-system mapping, dark-mode work and a pre-flight review.
+- **Impeccable** — https://impeccable.style/slop/
+  A design vocabulary and toolset for critique, source / browser detection and design-system checks.
+- **Frontend Craft** — https://github.com/nattergabriel/frontend-craft
+  A progressive-disclosure skill that synthesizes tell catalogs, design foundations and craft.
+- **Signs of AI Design** — https://github.com/febbhav/signs-of-ai-design
+  An 85-tell field guide with reliability and false-positive notes; use as a living reference, not an authorship detector.
+- **DefiTanjiro/AI Slop Detector** — https://github.com/DefiTanjiro/ai-slop-detector
+  A Claude Code / Codex skill with 190 numbered patterns and a smaller static source scanner; use for reference and local source review.
+- **Anti-AI Slop** — https://github.com/muris11/anti-ai-slop
+  A multi-agent skill taxonomy; useful as a cross-check, not as a bundle to install blindly.
+
+## Visual tell scanners checked 16 December 2026
+- **Pixelslop** — https://github.com/gabelul/pixelslop
+  Playwright-based browser review, three viewports, computed styles, contrast, 25 design patterns, five quality pillars and eight personas.
+- **Design Slop Cop** — https://github.com/AdrianKrebs/design-slop-cop
+  Open-source headless-browser scanner with 14 deterministic patterns and a small labeled-evaluation workflow.
+- **slop-detect** — https://github.com/ravidsrk/slop-detect
+  Versioned Chromium scanner and CLI. The 2026.11 public catalogue lists 45 design and 26 copy patterns plus separate craft, design-system and AEO checks. Its own calibration notes say broader held-out live validation is still pending.
+- **Slop Detector** — https://github.com/hayattcodes/Slop-Detector
+  Chrome extension and CLI; local deterministic rules with optional screenshot analysis through Claude. The optional screenshot mode is an external data transfer.
+- **Unslop UI** — https://unslopui.org/
+  Public URL / screenshot check for eight visual defaults. Its agency guidance says it measures the look, not authorship.
+- **LumioGuard Tools** — https://github.com/lumioguard/lumioguard-tools
+  Public multi-page Slopmeter, Leakpeek security check and Citecheck crawler-readability check. Slopmeter parses HTML and may mark incomplete client-rendered crawls provisional; it is not equivalent to a rendered-browser audit.
+- **Is This AI Slop? / Slop Lab** — https://github.com/davidcjw/is-this-ai-slop
+  Small server-side HTML heuristic; no JavaScript rendering. Its own README calls it a heuristic toy, not a tribunal.
+
+## Evidence and community discussions
+- **Adrian Krebs, "Scoring Show HN submissions for AI design patterns" (20 Apr 2026)** — https://www.adriankrebs.ch/blog/design-slop/
+  A Playwright / deterministic DOM study of 1,590 Show HN pages; useful for a sample of pattern prevalence, not a claim about all websites or proof of authorship.
+- **Kalka human-judgement benchmark discussion (18–27 Nov 2026)** — https://www.reddit.com/r/ClaudeDesign/comments/1xzct7f/anyone_want_to_help_me_test_a_is_this_ai_slop/
+  Reported 435 participants, 60 countries and about 5,400 judgements on 1,207 sites; overall match with reference answers was 66% on labeled screens. Self-selected Reddit sample; useful as a caution about subjectivity, not a representative benchmark.
+- **Signs-of-AI-Design discussion (22 Jul 2026)** — https://www.reddit.com/r/SideProject/comments/1v3tj5u/i_built_an_ai_design_slop_detector/
+  Community feedback emphasizes that individual tells decay and should be weighted by reliability and false-positive risk.
+- **False-positive discussion (4 Sep 2026)** — https://www.reddit.com/r/UI_Design/comments/1w70kqb/question_about_websites_looking_like_ai_slop/
+  Practitioners distinguish a single conventional design choice from the repeated, thoughtless combination that produces template sameness.
+- **Hierarchy discussion (29–30 Oct 2026)** — https://www.reddit.com/r/UI_Design/comments/1xifkp9/what_is_it_about_aidesigned_interfaces_that_makes/
+  Specific feedback about uniform spacing, equal-weight cards, repeated section recipes, badges without meaning and weak hierarchy.
+
+Reddit is self-selected qualitative evidence, not a statistical source. Keep date, sample, method and limits alongside any numbers.
 
 ## Motion
 - **Emil Kowalski — Skill** — https://emilkowal.ski/skill
-  Animation and interaction craft: find the few places motion helps (and what *not* to animate),
-  choose the right curve/duration/property, build and compare variants live, and audit existing
-  motion. Apple's fluid-motion principles adapted for the web.
-  → feeds [`skills/04-motion.md`](skills/04-motion.md).
+  Interaction craft: identify where motion helps, choose appropriate curves and durations, compare variants and audit existing motion.
 
 ## Testing
 - **Playwright** — https://playwright.dev
-  Browser automation we use to render, screenshot, and assert that the built page matches the
-  design at mobile and desktop widths. → feeds [`skills/05-testing-playwright.md`](skills/05-testing-playwright.md).
+  Browser automation used to render, screenshot and assert that the built page works at mobile, tablet and desktop sizes.
 
-## taste-skill (vendored, 2026-09-01)
-Leonxlnx/taste-skill is vendored at `vendor/taste-skill/` (skills + attribution;
-heavy example binaries omitted). Use `skills/brutalist-skill/SKILL.md` for the
-Industrial Brutalism / Tactical Telemetry system driving the 0xb0rn3 portfolio:
-dark substrate `#0A0A0A`, ONE accent, monospace telemetry, 0 border-radius,
-razor `grid; gap:1px` dividers, ASCII framing, scanlines + grain, macro clamp()
-headers with tight negative tracking. Bennie's site is exempt (its own identity).
+## Vendored references
+- **Taste Skill** — vendor/taste-skill/ (see its upstream README and license before adapting its material).
+- **ui-skills.com** — source for skills/08-craft.md: aspect ratio, nested radii, touch targets, readable wrapping, tabular numbers and visible focus.
 
-## ui-skills.com (2026-09-21)
-Design-engineering skills catalog (CLI + MCP + contributor library). Source for
-`skills/08-craft.md`: aspect-ratio to prevent layout shift, match nested border
-radius, 44px touch targets, text-balance/text-pretty, tabular-nums for data,
-Disney's 12 principles applied restrained, press-scale feedback, focus-visible.
-The craft layer under the taste and motion skills.
+The tool and pattern catalog is reviewed as a snapshot, not a permanent truth. See [11 · detector guidance](skills/11-visual-ai-tell-detection.md) for tool selection, methodology and limits.
