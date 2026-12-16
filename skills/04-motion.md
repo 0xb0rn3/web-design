@@ -33,6 +33,10 @@ motion that delays the task. When in doubt, cut it.
 Respect `prefers-reduced-motion: reduce` — drop or shorten non-essential motion, keep essential
 continuity as an instant state change. Never gate meaning behind an animation.
 
+## High-craft interaction patterns
+
+Use [12 · High-craft micro-interactions](12-high-craft-microinteractions.md) as the implementation catalogue. These patterns are options, not a checklist to force onto every page. Choose only those that clarify state, improve control feedback or preserve spatial continuity; match their character to the product and keep the interface useful with motion disabled.
+
 ## Review
 Build **two or three genuinely different** versions of a key interaction and compare them live;
 pick the one that feels right, not the first that works. Then audit the codebase for motion that
