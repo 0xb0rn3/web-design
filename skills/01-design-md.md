@@ -26,6 +26,7 @@ single source of truth: nothing in the UI uses a value that is not a token here.
 - **Motion** — default durations and easing curves as tokens (see [04](04-motion.md)).
 - **Components** — the rules for the handful that matter (button, input, card, nav): sizing,
   states, do/don't. Enough that two agents build them the same way.
+- **Mobile app surfaces (when present)** — supported platforms and window classes, safe-area / inset ownership, navigation model, platform-specific touch target units, text scaling, keyboard behavior, state coverage and native component boundaries. See [13 · Mobile app UI design](13-mobile-app-ui.md).
 
 ## Rules
 
@@ -36,6 +37,7 @@ single source of truth: nothing in the UI uses a value that is not a token here.
    assume — a color that passes in light often fails in dark.
 4. **Justify the accent.** One or two accent roles, tied to the brand. Accent is for emphasis and
    action, not decoration.
+5. **Respect platform units.** For native screens, define dp / pt / sp and system-inset behavior explicitly. Do not treat CSS px, dp and points as interchangeable; document platform-specific measurements beside the shared design tokens.
 
 ## Reuse real systems
 For inspiration or a fast start, real, analyzed `DESIGN.md` files exist for hundreds of brands
