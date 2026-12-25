@@ -1,6 +1,6 @@
 # AGENTS.md — the web-design contract
 
-**Any agent doing web design or building web UI reads this first, every time.** It is short on purpose. The detail lives in skills/.
+**Any agent doing web design, mobile app UI or building a program interface reads this first, every time.** It is short on purpose. The detail lives in skills/.
 
 ## The rule
 
@@ -9,6 +9,10 @@
 ## One design system for every surface
 
 A product's DESIGN.md governs **all** of its surfaces — the website and every native program (desktop apps, GUIs, tools). One palette, type, spacing, motion and component language everywhere, so the whole product reads as one thing. For ArxOS that single system is examples/arxos/DESIGN.md. When you build or change any program's UI, conform to that file; if a value is not a token there, it does not ship.
+
+## Mobile app UI
+
+For native iOS, Android or cross-platform app screens, read [13 · Mobile app UI design](skills/13-mobile-app-ui.md) before changing the interface. Treat Dribbble and other galleries as reference research, not production specifications; preserve the product's existing identity, follow platform safe-area / system-bar / keyboard conventions, and verify touch, accessibility and real device states.
 
 ## Non-negotiables
 

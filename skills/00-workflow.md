@@ -2,6 +2,8 @@
 
 The order of operations for any web-design task. Do not skip phases; each feeds the next. For major visual work, read [10 · Art direction](10-art-direction-originality.md); use [11 · detector guidance](11-visual-ai-tell-detection.md) only as a review aid.
 
+For native or cross-platform mobile app screens, also read [13 · Mobile app UI design](13-mobile-app-ui.md). Use its screen-flow, platform geometry and device-verification guidance alongside this workflow; do not treat a responsive web screenshot as proof of app usability.
+
 ## 1. Brief and project inference
 
 Before choosing anything visual, inspect the request, repository, real product and existing design. Determine:
@@ -16,6 +18,8 @@ Write a concise brief and a one-sentence visual thesis. The thesis must be speci
 ## 2. Audit and research the existing product
 
 List the elements that work and the real defects before changing anything. Inspect architecture, current tokens, routes, components, content, screenshots and real usage. For major redesigns, gather a small set of purposeful references, including at least one reference outside the product's category. Record what you learned; do not copy full screens.
+
+For mobile apps, additionally inspect screen flows, permission states, app bars, navigation, system bars / insets, keyboard behavior, text scaling, accessibility settings and the actual device sizes in use.
 
 ## 3. Explore a direction
 
@@ -47,7 +51,7 @@ Apply [04](04-motion.md) and consult [12](12-high-craft-microinteractions.md) fo
 
 ## 9. Prove it
 
-Run [05](05-testing-playwright.md): render in a real browser at mobile, tablet and desktop sizes. Capture screenshots, assert no horizontal overflow, check contrast, focus and key interactions. Inspect the screenshots by eye. A static code read is not proof.
+Run [05](05-testing-playwright.md): render web surfaces in a real browser at mobile, tablet and desktop sizes. For app surfaces, follow [13 · Mobile app UI design](13-mobile-app-ui.md) and verify on an emulator or physical device. Capture screenshots, check contrast, focus, touch targets, system insets and key interactions. Inspect the result by eye. A static code read is not proof.
 
 ## 10. Optional detector pass
 

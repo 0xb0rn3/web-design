@@ -1,6 +1,6 @@
 # web-design
 
-The canonical **web design skill set** for all of our sites and web UI work. Every agent (Claude Code, Cursor, v0 and our own) reads this repo before designing or building a page, so the result is specific to the product rather than an interchangeable template.
+The canonical **product UI design skill set** for our sites, web UI and mobile app UI work. Every agent (Claude Code, Cursor, v0 and our own) reads this repo before designing or building a page or app screen, so the result is specific to the product rather than an interchangeable template.
 
 This private reference contains plain-Markdown skills, a DESIGN.md methodology, a credited synthesis of public design and craft resources, and a Playwright harness to test what actually shipped.
 
@@ -30,11 +30,13 @@ This private reference contains plain-Markdown skills, a DESIGN.md methodology, 
 | 10 | Art direction & originality | Distinctive product-specific visual language |
 | 11 | Visual AI-tell detection | Current scanners, evidence quality, privacy and false positives |
 | 12 | High-craft micro-interactions | Ten optional spring-driven interaction patterns, implementation guidance and fallbacks |
+| 13 | Mobile app UI design | Native and cross-platform app hierarchy, navigation, platform geometry, touch, accessibility and device verification |
 
 ## Repository structure
 
     AGENTS.md                  agent contract (read first)
     skills/                    numbered design and engineering skills (00–12)
+    skills/13-mobile-app-ui.md mobile app UI design and device verification
     templates/DESIGN.md        starter design-system document
     resources.md               credited source catalogue
     examples/arxos/            worked application of the system
