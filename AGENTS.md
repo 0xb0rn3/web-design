@@ -1,6 +1,6 @@
 # AGENTS.md — the web-design contract
 
-**Any agent doing web design or building web UI reads this first, every time.** It is short on purpose. The detail lives in skills/.
+**Any agent doing web design, mobile app UI or building a program interface reads this first, every time.** It is short on purpose. The detail lives in skills/.
 
 ## The rule
 
