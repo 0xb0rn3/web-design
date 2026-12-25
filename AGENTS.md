@@ -10,6 +10,10 @@
 
 A product's DESIGN.md governs **all** of its surfaces — the website and every native program (desktop apps, GUIs, tools). One palette, type, spacing, motion and component language everywhere, so the whole product reads as one thing. For ArxOS that single system is examples/arxos/DESIGN.md. When you build or change any program's UI, conform to that file; if a value is not a token there, it does not ship.
 
+## Mobile app UI
+
+For native iOS, Android or cross-platform app screens, read [13 · Mobile app UI design](skills/13-mobile-app-ui.md) before changing the interface. Treat Dribbble and other galleries as reference research, not production specifications; preserve the product's existing identity, follow platform safe-area / system-bar / keyboard conventions, and verify touch, accessibility and real device states.
+
 ## Non-negotiables
 
 1. **One source of truth.** The project has a DESIGN.md (copy templates/DESIGN.md). Read it before writing UI; if it does not exist, create it first. Every color, size, radius and motion value comes from its tokens.
