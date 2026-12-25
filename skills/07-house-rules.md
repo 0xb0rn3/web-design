@@ -11,6 +11,8 @@ the project's actual architecture.
 
 Do not apply a pattern because it is popular. Do not turn a project into a generic AI SaaS template.
 
+For native or cross-platform mobile app UI, this master directive is supplemented by [13 · Mobile app UI design](13-mobile-app-ui.md). That skill governs app navigation, safe areas, system bars, touch behavior, text scaling, keyboard handling and device-level proof. It does not replace this directive's security, privacy, accessibility or existing-identity requirements.
+
 > **Never claim something is tested, verified, deployed, legally approved, indexed, audited or
 > configured without evidence you actually have.** This applies to Search Console, DNS, production
 > HTTPS, CDN config, analytics, legal compliance, backlinks and Lighthouse scores.
