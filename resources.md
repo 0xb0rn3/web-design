@@ -57,6 +57,20 @@ The public design-for-AI resources this skill set synthesizes. Read the source w
 Reddit is self-selected qualitative evidence, not a statistical source. Keep date, sample, method and limits alongside any numbers.
 
 ## Motion
+## Mobile app UI references
+- **Dribbble · Mobile app search** — https://dribbble.com/search/mobile-app
+  A changing visual-inspiration feed for discovering screen composition, navigation, information hierarchy, dashboard density and app-specific interaction concepts. Treat shots as concepts to critique, not tested UX specifications or assets to copy.
+- **Apple Human Interface Guidelines · Accessibility** — https://developer.apple.com/design/human-interface-guidelines/accessibility
+  Platform accessibility conventions, including iOS control sizing and mobility considerations.
+- **Android Developers · Edge-to-edge design** — https://developer.android.com/design/ui/mobile/guides/layout-and-content/edge-to-edge
+  System bars, cutouts, gesture regions and safe placement of interactive content.
+- **Android Developers · Window insets (Compose)** — https://developer.android.com/develop/ui/compose/system/insets
+  Technical reference for system UI, display cutouts and insets.
+- **Android Accessibility · Touch target size** — https://support.google.com/accessibility/android/answer/7101858
+  Guidance for touch target dimensions, spacing and testing.
+- **Material Design 3 · Navigation bar** — https://m3.material.io/components/navigation-bar/overview
+  Guidance for small-window top-level destinations and navigation-bar usage.
+
 - **Emil Kowalski — Skill** — https://emilkowal.ski/skill
   Interaction craft: identify where motion helps, choose appropriate curves and durations, compare variants and audit existing motion.
 
