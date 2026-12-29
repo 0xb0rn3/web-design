@@ -97,7 +97,15 @@ For FitMe, the confirmed exclusions are specific to that brand:
 - **No intimidating bodybuilding presentation:** avoid extreme physique-first imagery, competitive posturing, hostile copy or assumptions that the visitor is already advanced.
 - **No cold clinical health-portal feel:** explain measurements and safety-related information responsibly, but use practical, approachable language and humane visual presentation rather than sterile medical-dashboard conventions.
 
-These FitMe exclusions are not universal rules for other brands. Another product may legitimately need a clinical, technical or specialist presentation when its audience and purpose call for it.
+FitMe's confirmed writing voice is **quietly encouraging**:
+- Prefer calm, plain-spoken support that respects the user's effort and autonomy.
+- Encourage steady progress without guilt, shame, pressure, competitive bravado or exaggerated praise.
+- Avoid motivational clichés, forced slang, exclamation-heavy slogans, overfamiliar coach banter and commands such as "no excuses".
+- In setbacks or difficult sessions, offer a practical next step without judgement. Keep advice within verified product capability; do not imply diagnosis or medical assessment.
+
+Illustrative tone: "Start where you are. Build from there." / "Your session is saved. Keep going at your pace." These are tone examples, not mandatory copy.
+
+These FitMe exclusions and voice rules are not universal rules for other brands. Another product may legitimately need a clinical, technical or specialist presentation when its audience and purpose call for it.
 
 ### 7. Residue and incomplete output
 
