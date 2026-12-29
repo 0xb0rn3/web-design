@@ -35,6 +35,8 @@ For each brand, collect:
 
 Record unanswered questions as unknown; never silently convert a proposal into an approved brand decision. Keep a dated or versioned decision log per brand so future design work uses confirmed answers rather than inferred personality.
 
+Treat owner-defined exclusions as **binding design constraints**, not optional mood-board preferences. Translate each exclusion into concrete checks for copy, imagery, composition, color, interaction and motion. Keep exclusions brand-specific: a style rejected for one product is not automatically forbidden for its siblings. Record the rejected pattern and the reason so later contributors do not reintroduce it under a new name.
+
 ## 3. Create independent brand territories
 
 Explore at least three materially different directions for significant redesigns. A direction must change composition, content hierarchy, imagery or interaction grammar—not merely the accent color or font.
@@ -49,6 +51,7 @@ A useful direction card includes:
 - Component character (surface, border, radius, density, states).
 - Motion behavior and reduced-motion fallback.
 - What is intentionally not shared with sibling brands.
+- Explicit anti-patterns and exclusions, translated into observable decisions for copy, imagery, composition, effects and motion.
 
 Do not give every project the same centered hero, three feature cards, bento grid, gradient, pill buttons, dark surface, icon style or scroll animation. Shared components are allowed only when the information architecture and task genuinely match; skinning one universal template is not a brand strategy.
 
@@ -102,5 +105,6 @@ If two sites feel interchangeable, change their visual grammar—not just their 
 8. Playwright, accessibility, responsive and performance checks pass.
 9. Screenshots inspected at mobile, tablet and desktop.
 10. Live deployment verified.
+11. Every confirmed owner exclusion is checked against the rendered page, assets and copy; any exception is deliberate, documented and approved.
 
 Do not call a concept a redesign, a mockup a shipped UI, or a preview a production deployment.
