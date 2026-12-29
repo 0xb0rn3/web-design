@@ -6,6 +6,10 @@
 
 > Design for **this** product. Infer the brief, commit to a visual thesis and design system, build against DESIGN.md, then audit for unexamined defaults and prove the result in the browser.
 
+## Multiple sites, multiple identities
+
+When an owner has more than one product or site, read [14 · Multi-brand identity discovery](skills/14-multi-brand-identity-discovery.md) before redesigning. Interview the owner, audit each live site and create independent visual theses. Share accessibility, responsive, performance, privacy, content and testing standards—not a universal palette, hero, card recipe, type pairing, navigation or motion system. Do not treat one site's approved design as the template for its siblings.
+
 ## One design system for every surface
 
 A product's DESIGN.md governs **all** of its surfaces — the website and every native program (desktop apps, GUIs, tools). One palette, type, spacing, motion and component language everywhere, so the whole product reads as one thing. For ArxOS that single system is examples/arxos/DESIGN.md. When you build or change any program's UI, conform to that file; if a value is not a token there, it does not ship.
