@@ -41,21 +41,33 @@ Design implications to test:
 
 This is the owner's preferred visitor sequence, not permission to make unverified feature, offline or privacy claims.
 
+### 04 · Evidence / proof
+
+**Answer:** A combination of real FitMe app screenshots, workout and progress examples, and posture-analysis demonstrations.
+
+Design implications to test:
+- Use genuine app screens to show the real interface and actual workflows.
+- Use workout and progress examples to make tracking, history and improvement tangible.
+- Use posture-analysis demonstrations to explain visual guidance and movement-related capabilities.
+- Clearly label what is available in the current release, what is a controlled demonstration, and what remains planned or experimental.
+- Do not fabricate screens, measurements, records, detection accuracy or outcomes. Do not present roadmap capabilities as shipped.
+
+This confirms the preferred mix of evidence types. It does not establish that every posture-analysis capability is currently released or verified on supported devices.
+
 ## Open questions
 
 Ask one question at a time and update this file when the owner answers.
 
-1. **Proof:** Which real product evidence should lead — app screens, workout / progress views, posture-analysis demonstrations, privacy details, or release history?
-2. **Imagery:** Should the site lead with real FitMe app screens, documentary training photography, diagrams, or a carefully chosen mix?
-3. **Brand exclusions:** What should FitMe never feel like (for example, a generic supplement brand, competitive bodybuilding site, clinical health portal, or AI hype landing page)?
-4. **Voice:** How much personality should the writing have — concise and technical, quietly encouraging, or more conversational?
+1. **Imagery:** Should the site lead with real FitMe app screens, documentary training photography, diagrams, or a carefully chosen mix?
+2. **Brand exclusions:** What should FitMe never feel like (for example, a generic supplement brand, competitive bodybuilding site, clinical health portal, or AI hype landing page)?
+3. **Voice:** How much personality should the writing have — concise and technical, quietly encouraging, or more conversational?
 
 ## Design implications (provisional)
 
 - Use a dual register: instrument-grade clarity for metrics and product capability; warm, direct copy for guidance and onboarding.
 - Address beginners, experienced home-workout users and gym users through clear pathways without splitting them into separate brand identities.
 - Structure the journey as feature exploration first, download second, offline explanation third, and privacy detail fourth.
-- Let real app UI and verified capabilities carry credibility. Label roadmap items as planned rather than shipped.
+- Ground feature exploration in genuine app screens, workout/progress examples and posture-analysis demonstrations; visibly distinguish available, demonstration-only and planned capabilities.
 - Build a distinct FitMe composition and navigation pattern; do not borrow the same hero, card grid, or visual rhythm from MetaClean, ArxOS or Stingray Security Labs.
 - Keep mobile-first behavior, WCAG AA contrast, performance, reduced-motion support and honest privacy claims as shared quality requirements.
 
@@ -66,7 +78,7 @@ Ask one question at a time and update this file when the owner answers.
 | First impression | Confirmed | Balanced performance-focused instrument + supportive coaching companion |
 | Primary audience | Confirmed | Beginners + experienced home-workout users + gym users |
 | First-visit journey | Confirmed | Features → download → offline approach → privacy |
-| Evidence / proof | Open | Ask owner |
+| Evidence / proof | Confirmed | Real app screens + workout/progress examples + posture-analysis demonstrations |
 | Imagery | Open | Ask owner |
 | Exclusions | Open | Ask owner |
 | Writing voice | Open | Ask owner |
