@@ -87,6 +87,18 @@ Look for:
 
 Replace the copy with true product facts, direct labels and useful examples. Use actual product evidence. Keep unsupported claims out.
 
+#### Honor the product's explicit exclusions
+
+Read the project's owner interview and DESIGN.md before approving the tone or art direction. A rejected aesthetic can reappear through copy, image selection, page composition, badges, motion or interaction even when the colors change. Check exclusions across all of those surfaces and record any deliberate exception.
+
+For FitMe, the confirmed exclusions are specific to that brand:
+- **No AI-hype landing page:** do not make AI the identity, imply magic or autonomy that does not exist, use inflated capability language, fake precision, speculative accuracy numbers or gratuitous futuristic effects. Describe real AI-assisted functions plainly and only when verified in the current product.
+- **No generic supplement-brand selling:** avoid miracle transformations, body-shaming, hard-sell urgency, glossy supplement-ad layouts and empty performance slogans.
+- **No intimidating bodybuilding presentation:** avoid extreme physique-first imagery, competitive posturing, hostile copy or assumptions that the visitor is already advanced.
+- **No cold clinical health-portal feel:** explain measurements and safety-related information responsibly, but use practical, approachable language and humane visual presentation rather than sterile medical-dashboard conventions.
+
+These FitMe exclusions are not universal rules for other brands. Another product may legitimately need a clinical, technical or specialist presentation when its audience and purpose call for it.
+
 ### 7. Residue and incomplete output
 
 Remove accidental user-facing artifacts such as:
@@ -127,6 +139,7 @@ A significant UI change is not ready until:
 - The visual thesis and DESIGN.md still describe the rendered result.
 - High-severity usability, accessibility, integrity and privacy problems are fixed.
 - Generic patterns have been reviewed in context, not mechanically banned.
+- The rendered page, copy, imagery and motion have been checked against every confirmed owner exclusion.
 - Mobile, tablet and desktop screenshots have been inspected.
 - The tool and ruleset version are recorded when a detector was used.
 - The page remains useful and recognizable after decorative effects are removed.
