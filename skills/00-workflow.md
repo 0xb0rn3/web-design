@@ -2,6 +2,8 @@
 
 The order of operations for any web-design task. Do not skip phases; each feeds the next. For major visual work, read [10 · Art direction](10-art-direction-originality.md); use [11 · detector guidance](11-visual-ai-tell-detection.md) only as a review aid.
 
+For owners with multiple products or sites, read [14 · Multi-brand identity discovery](14-multi-brand-identity-discovery.md) before committing to any redesign. Run the owner interview and establish a separate visual thesis per site. Shared engineering standards are not permission to reuse a visual template.
+
 For native or cross-platform mobile app screens, also read [13 · Mobile app UI design](13-mobile-app-ui.md). Use its screen-flow, platform geometry and device-verification guidance alongside this workflow; do not treat a responsive web screenshot as proof of app usability.
 
 ## 1. Brief and project inference
@@ -21,6 +23,8 @@ List the elements that work and the real defects before changing anything. Inspe
 
 For mobile apps, additionally inspect screen flows, permission states, app bars, navigation, system bars / insets, keyboard behavior, text scaling, accessibility settings and the actual device sizes in use.
 
+For multi-site owners, compare the sites side by side. Identify shared visual patterns that are intentional and repeated patterns that exist only because a common starter or copied layout was used. Do not fix sameness by changing only colors.
+
 ## 3. Explore a direction
 
 For significant work, sketch or describe three genuinely different compositions before committing. Change layout, hierarchy, imagery or visual idea, not just the accent color. If the product already has a strong identity, preserve it and refine it rather than restarting.
@@ -32,10 +36,11 @@ Use [10 · Art direction & originality](10-art-direction-originality.md) for the
 Decide the system deliberately:
 - Existing product → inherit its tokens and components; modernize by audit, not wholesale rewrite.
 - New product → choose a foundation that fits the brief and team. Fewer, better primitives beat a big kit used shallowly.
+- Multi-brand portfolio → keep separate brand tokens, typography, composition, navigation and motion. Share only neutral implementation foundations and components that serve genuinely equivalent tasks.
 
 ## 5. DESIGN.md
 
-Author or update DESIGN.md (see [01](01-design-md.md)). Record reasoning alongside color, type, spacing, radii, elevation, motion, image language, composition and component rules. This is the contract for implementation.
+Author or update DESIGN.md (see [01](01-design-md.md)). Record reasoning alongside color, type, spacing, radii, elevation, motion, image language, composition and component rules. This is the contract for implementation. Each sibling brand gets its own contract.
 
 ## 6. Build
 
