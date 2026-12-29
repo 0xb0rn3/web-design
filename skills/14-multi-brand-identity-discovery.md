@@ -9,7 +9,7 @@ Use this skill when one owner has multiple products, project sites or sub-brands
 For every site, record:
 - Product / organisation and its real purpose.
 - Primary audience and the situation in which they arrive.
-- The one most important visitor task.
+- The first visitor action and the intended order of subsequent actions.
 - Evidence the site can show: real screens, screenshots, product artifacts, documentation, verified outcomes, photography or research.
 - Existing logo, wordmark, icon, colors, type, photography and language that must be preserved.
 - What is already recognisable and what currently feels generic.
@@ -25,7 +25,7 @@ For each brand, collect:
 1. **Audience:** Who should feel this site was made for them?
 2. **Emotional register:** What should they feel in the first 10 seconds?
 3. **Positioning:** What should this brand be known for, and what should it never be mistaken for?
-4. **Primary action:** What should a first-time visitor do?
+4. **Primary action and journey:** What should a first-time visitor do first, and in what order should later actions or trust information appear? Record the hierarchy rather than collapsing every step into one CTA.
 5. **Proof:** What real artifact or evidence earns trust?
 6. **Imagery:** Product screenshots, documentary photography, diagrams, technical drawings, real-world objects, or no imagery?
 7. **Typography:** Quiet and functional, expressive, technical, editorial, or another direction? Verify actual font availability and licensing.
@@ -58,7 +58,7 @@ These are research hypotheses based on current project context, not approved fin
 
 | Brand | Known foundation | Initial territory to test | Must not assume |
 |---|---|---|---|
-| FitMe | Training and personal progress; angular three-ribbon F; AMOLED / graphite with violet and a small pink terminal accent. **Confirmed emotional register:** balance a focused performance instrument with a supportive, approachable coaching companion. | A precise training instrument with human warmth: clear session / progress evidence paired with encouraging, non-intimidating guidance. | That every planned vision / coaching feature is already released, or that the emotional direction approves a specific layout. |
+| FitMe | Training and personal progress; angular three-ribbon F; AMOLED / graphite with violet and a small pink terminal accent. **Confirmed emotional register:** balance a focused performance instrument with a supportive, approachable coaching companion. **Confirmed audience:** beginners, experienced home-workout users and gym users. **Confirmed visitor journey:** explore features → download → offline approach → privacy details. | A precise training instrument with human warmth: clear feature and progress evidence paired with encouraging, non-intimidating guidance. | That every planned vision / coaching feature is already released, or that the emotional direction approves a specific layout. |
 | MetaClean | Metadata and duplicate cleaning; Rust-first direction; local processing and explicit review / recovery | A precise media inspection tool: provenance, clean state, comparison and reversible decisions | That a proposed palette, AI model capability or every format is already shipped |
 | ArxOS | Arch-based OS; black / blue; mountain motif; technical desktop audience | A systems-focused environment: desktop evidence, architecture, release information and deliberate technical typography | That it should look like another generic Linux distribution landing page |
 | Stingray Security Labs | Security / research / services identity | A credible research lab: measured evidence, clear service boundaries, diagrams and restrained technical language | That dramatic hacker imagery, threat claims or unsupported certifications add trust |
