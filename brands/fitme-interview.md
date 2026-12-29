@@ -105,6 +105,10 @@ Ask one question at a time and update this file when the owner answers.
 
 No remaining FitMe interview questions are currently recorded.
 
+## Website design contract
+
+The website-specific design direction is being kept separately from the Android interface contract. See [FitMe website design direction PR #36](https://github.com/0xb0rn3/fitme/pull/36). It translates the confirmed interview answers into page order, visual rules, evidence requirements, privacy-copy checks and implementation gates. It is documentation-only until reviewed and merged.
+
 ## Design implications (provisional)
 
 - Use a dual register: instrument-grade clarity for metrics and product capability; warm, direct copy for guidance and onboarding.
