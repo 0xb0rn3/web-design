@@ -54,13 +54,25 @@ Design implications to test:
 
 This confirms the preferred mix of evidence types. It does not establish that every posture-analysis capability is currently released or verified on supported devices.
 
+### 05 · Imagery
+
+**Answer:** Use realistic training photography alongside the product evidence.
+
+Design implications to test:
+- Use natural-looking, documentary-style training photography that feels credible, approachable and inclusive of beginners, experienced home trainees and gym users.
+- Prefer real training environments, believable movement and practical clothing over staged bodybuilding poses, exaggerated physiques, glossy supplement advertising or generic gym-stock imagery.
+- Keep photography in a supporting role: real app screens, workout/progress examples and clearly labelled posture-analysis demonstrations remain the primary evidence of what FitMe does.
+- Use photography to communicate the human training context and emotional warmth, not to imply features, outcomes, athlete endorsements or user testimonials that have not been verified.
+- Prefer owner-supplied or properly licensed images; record provenance and usage rights for every production asset. Do not use unlicensed stock or generated people as if they were real FitMe users.
+
+This confirms the imagery direction, not any specific photograph, subject, shoot, licensing choice or final art direction.
+
 ## Open questions
 
 Ask one question at a time and update this file when the owner answers.
 
-1. **Imagery:** Should the site lead with real FitMe app screens, documentary training photography, diagrams, or a carefully chosen mix?
-2. **Brand exclusions:** What should FitMe never feel like (for example, a generic supplement brand, competitive bodybuilding site, clinical health portal, or AI hype landing page)?
-3. **Voice:** How much personality should the writing have — concise and technical, quietly encouraging, or more conversational?
+1. **Brand exclusions:** What should FitMe never feel like (for example, a generic supplement brand, competitive bodybuilding site, clinical health portal, or AI hype landing page)?
+2. **Voice:** How much personality should the writing have — concise and technical, quietly encouraging, or more conversational?
 
 ## Design implications (provisional)
 
@@ -68,6 +80,7 @@ Ask one question at a time and update this file when the owner answers.
 - Address beginners, experienced home-workout users and gym users through clear pathways without splitting them into separate brand identities.
 - Structure the journey as feature exploration first, download second, offline explanation third, and privacy detail fourth.
 - Ground feature exploration in genuine app screens, workout/progress examples and posture-analysis demonstrations; visibly distinguish available, demonstration-only and planned capabilities.
+- Use realistic, documentary-style training photography as supporting context, while the app UI and verified product examples remain the core proof.
 - Build a distinct FitMe composition and navigation pattern; do not borrow the same hero, card grid, or visual rhythm from MetaClean, ArxOS or Stingray Security Labs.
 - Keep mobile-first behavior, WCAG AA contrast, performance, reduced-motion support and honest privacy claims as shared quality requirements.
 
@@ -79,6 +92,6 @@ Ask one question at a time and update this file when the owner answers.
 | Primary audience | Confirmed | Beginners + experienced home-workout users + gym users |
 | First-visit journey | Confirmed | Features → download → offline approach → privacy |
 | Evidence / proof | Confirmed | Real app screens + workout/progress examples + posture-analysis demonstrations |
-| Imagery | Open | Ask owner |
+| Imagery | Confirmed | Realistic training photography alongside real product evidence |
 | Exclusions | Open | Ask owner |
 | Writing voice | Open | Ask owner |
