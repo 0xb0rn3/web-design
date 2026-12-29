@@ -80,11 +80,30 @@ Design guardrails:
 
 These are explicit exclusions across copy, imagery, layout, motion and feature presentation. They do not prohibit accurate descriptions of AI-assisted features where they genuinely exist; such capabilities must be described plainly and verified against the shipped product.
 
+### 07 · Writing voice
+
+**Answer:** Quietly encouraging.
+
+Voice principles:
+- Be calm, clear and supportive; respect the reader's effort without overpraising ordinary actions.
+- Encourage consistency and steady progress without pressure, guilt, shame or competitive bravado.
+- Use plain, direct language. Explain metrics and training concepts accurately without making the whole product sound clinical.
+- Keep prompts brief and useful. Let the user stay in control; do not make the coach persona needy, theatrical or overfamiliar.
+- Avoid motivational clichés, exclamation-heavy slogans, forced slang, exaggerated praise and commands such as "no excuses".
+- When a session is difficult or a user misses a goal, respond without judgement and offer a practical next step.
+
+Tone examples (illustrative, not fixed interface copy):
+- "Start where you are. Build from there."
+- "Your session is saved. Keep going at your pace."
+- "A lighter session may be a good fit today."
+
+These examples define tone only; any training or recovery suggestion still needs to be supported by actual product logic and must not imply a medical assessment.
+
 ## Open questions
 
 Ask one question at a time and update this file when the owner answers.
 
-1. **Voice:** How much personality should the writing have — concise and technical, quietly encouraging, or more conversational?
+No remaining FitMe interview questions are currently recorded.
 
 ## Design implications (provisional)
 
@@ -94,6 +113,7 @@ Ask one question at a time and update this file when the owner answers.
 - Ground feature exploration in genuine app screens, workout/progress examples and posture-analysis demonstrations; visibly distinguish available, demonstration-only and planned capabilities.
 - Use realistic, documentary-style training photography as supporting context, while the app UI and verified product examples remain the core proof.
 - Explicitly avoid AI-hype landing-page language and effects, generic supplement-brand selling, intimidating bodybuilding presentation and cold clinical-portal styling.
+- Use a quietly encouraging voice: calm, plain-spoken and respectful, with no pressure, guilt, motivational clichés or exaggerated praise.
 - Build a distinct FitMe composition and navigation pattern; do not borrow the same hero, card grid, or visual rhythm from MetaClean, ArxOS or Stingray Security Labs.
 - Keep mobile-first behavior, WCAG AA contrast, performance, reduced-motion support and honest privacy claims as shared quality requirements.
 
@@ -107,4 +127,4 @@ Ask one question at a time and update this file when the owner answers.
 | Evidence / proof | Confirmed | Real app screens + workout/progress examples + posture-analysis demonstrations |
 | Imagery | Confirmed | Realistic training photography alongside real product evidence |
 | Brand exclusions | Confirmed | No AI-hype landing page, generic supplement brand, intimidating bodybuilding brand or clinical health portal |
-| Writing voice | Open | Ask owner |
+| Writing voice | Confirmed | Quietly encouraging: calm, clear, supportive and non-judgemental; no hype, pressure or clichés |
