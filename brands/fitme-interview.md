@@ -67,12 +67,24 @@ Design implications to test:
 
 This confirms the imagery direction, not any specific photograph, subject, shoot, licensing choice or final art direction.
 
+### 06 · Brand exclusions
+
+**Answer:** FitMe must never feel like an AI-hype landing page, a generic supplement brand, an intimidating bodybuilding brand, or a clinical health portal.
+
+Design guardrails:
+- Do not make AI the brand identity or rely on breathless claims, "magic" language, inflated capability promises, fake precision, or futuristic effects to create excitement.
+- Avoid supplement-advertising conventions: aggressive transformation promises, glossy product-pitch layouts, hard-sell urgency, and generic performance slogans.
+- Avoid intimidation: extreme physique imagery, competitive-bodybuilding posturing, hostile copy, or assumptions that users are already advanced.
+- Avoid a cold medical-portal aesthetic. Keep measurements and safety-related explanations clear and responsible, but make the product experience human, practical and approachable.
+- Let real product behavior, useful training guidance and honest evidence establish credibility.
+
+These are explicit exclusions across copy, imagery, layout, motion and feature presentation. They do not prohibit accurate descriptions of AI-assisted features where they genuinely exist; such capabilities must be described plainly and verified against the shipped product.
+
 ## Open questions
 
 Ask one question at a time and update this file when the owner answers.
 
-1. **Brand exclusions:** What should FitMe never feel like (for example, a generic supplement brand, competitive bodybuilding site, clinical health portal, or AI hype landing page)?
-2. **Voice:** How much personality should the writing have — concise and technical, quietly encouraging, or more conversational?
+1. **Voice:** How much personality should the writing have — concise and technical, quietly encouraging, or more conversational?
 
 ## Design implications (provisional)
 
@@ -81,6 +93,7 @@ Ask one question at a time and update this file when the owner answers.
 - Structure the journey as feature exploration first, download second, offline explanation third, and privacy detail fourth.
 - Ground feature exploration in genuine app screens, workout/progress examples and posture-analysis demonstrations; visibly distinguish available, demonstration-only and planned capabilities.
 - Use realistic, documentary-style training photography as supporting context, while the app UI and verified product examples remain the core proof.
+- Explicitly avoid AI-hype landing-page language and effects, generic supplement-brand selling, intimidating bodybuilding presentation and cold clinical-portal styling.
 - Build a distinct FitMe composition and navigation pattern; do not borrow the same hero, card grid, or visual rhythm from MetaClean, ArxOS or Stingray Security Labs.
 - Keep mobile-first behavior, WCAG AA contrast, performance, reduced-motion support and honest privacy claims as shared quality requirements.
 
@@ -93,5 +106,5 @@ Ask one question at a time and update this file when the owner answers.
 | First-visit journey | Confirmed | Features → download → offline approach → privacy |
 | Evidence / proof | Confirmed | Real app screens + workout/progress examples + posture-analysis demonstrations |
 | Imagery | Confirmed | Realistic training photography alongside real product evidence |
-| Exclusions | Open | Ask owner |
+| Brand exclusions | Confirmed | No AI-hype landing page, generic supplement brand, intimidating bodybuilding brand or clinical health portal |
 | Writing voice | Open | Ask owner |
