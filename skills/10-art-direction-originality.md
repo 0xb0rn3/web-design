@@ -90,7 +90,7 @@ A useful art direction states both what the product should feel like and what it
 - Visual effects: gradients, glows, glass, 3D motifs, badges and decorative overlays.
 - Interaction and motion: assistant-like behaviors, attention-grabbing animation and effects that imply capabilities that are not present.
 
-For FitMe, the owner has explicitly rejected AI-hype landing pages, generic supplement brands, intimidating bodybuilding brands and clinical health portals. That means a credible training product with a supportive human tone: show real product capability, believable training contexts and measured explanations. Do not replace those exclusions with a fashionable "anti-AI" template; design for the product and audience.
+For FitMe, the owner has explicitly rejected AI-hype landing pages, generic supplement brands, intimidating bodybuilding brands and clinical health portals. The confirmed writing voice is quietly encouraging: calm, plain-spoken, supportive and non-judgemental, without pressure, guilt, motivational clichés or exaggerated praise. That means a credible training product with a supportive human tone: show real product capability, believable training contexts and measured explanations. Do not replace those exclusions with a fashionable "anti-AI" template; design for the product and audience.
 
 ## 6. Make imagery specific and believable
 
