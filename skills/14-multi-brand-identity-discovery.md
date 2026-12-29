@@ -33,7 +33,7 @@ For each brand, collect:
 9. **Exclusions:** What styles, phrases, imagery, effects or patterns feel wrong?
 10. **Constraints:** Accessibility, performance, privacy, content, platform, deployment and maintenance boundaries.
 
-Record unanswered questions as unknown; never silently convert a proposal into an approved brand decision.
+Record unanswered questions as unknown; never silently convert a proposal into an approved brand decision. Keep a dated or versioned decision log per brand so future design work uses confirmed answers rather than inferred personality.
 
 ## 3. Create independent brand territories
 
@@ -58,13 +58,13 @@ These are research hypotheses based on current project context, not approved fin
 
 | Brand | Known foundation | Initial territory to test | Must not assume |
 |---|---|---|---|
-| FitMe | Training and personal progress; angular three-ribbon F; AMOLED / graphite with violet and a small pink terminal accent | A focused training instrument: session clarity, progress evidence and trustworthy offline-first product details | That every planned vision / coaching feature is already released |
+| FitMe | Training and personal progress; angular three-ribbon F; AMOLED / graphite with violet and a small pink terminal accent. **Confirmed emotional register:** balance a focused performance instrument with a supportive, approachable coaching companion. | A precise training instrument with human warmth: clear session / progress evidence paired with encouraging, non-intimidating guidance. | That every planned vision / coaching feature is already released, or that the emotional direction approves a specific layout. |
 | MetaClean | Metadata and duplicate cleaning; Rust-first direction; local processing and explicit review / recovery | A precise media inspection tool: provenance, clean state, comparison and reversible decisions | That a proposed palette, AI model capability or every format is already shipped |
 | ArxOS | Arch-based OS; black / blue; mountain motif; technical desktop audience | A systems-focused environment: desktop evidence, architecture, release information and deliberate technical typography | That it should look like another generic Linux distribution landing page |
 | Stingray Security Labs | Security / research / services identity | A credible research lab: measured evidence, clear service boundaries, diagrams and restrained technical language | That dramatic hacker imagery, threat claims or unsupported certifications add trust |
 | Oxborn3 portfolio | Personal engineering / project portfolio context | An authored engineering journal / project index with real artifacts and decisions | That it should visually imitate any one product site |
 
-Replace or refine these hypotheses after the interview. If another site is in scope, add it as a separate row and interview it independently.
+Replace or refine these hypotheses after the interview. If another site is in scope, add it as a separate row and interview it independently. The FitMe answer and remaining questions are tracked in [brands/fitme-interview.md](../brands/fitme-interview.md).
 
 ## 5. Use Figma and Canva for different jobs
 
