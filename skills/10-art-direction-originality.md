@@ -49,7 +49,7 @@ These are prompts for exploration, not templates. Choose the direction that best
 
 If the user or product already has an established visual identity, preserve it. Do not reopen settled decisions or replace an existing identity with a fashionable new one just to appear creative.
 
-Record the chosen direction in the project's DESIGN.md: visual thesis, useful reference observations, composition grammar, imagery, type rationale and project-specific exclusions.
+Record the chosen direction in the project's DESIGN.md: visual thesis, useful reference observations, composition grammar, imagery, type rationale and project-specific exclusions. Treat confirmed exclusions as hard constraints and translate them into observable do / do-not rules for copy, imagery, composition, effects and motion. Do not assume a style rejected by one brand is wrong for every other brand.
 
 ## 4. Compose the page like a designed object
 
@@ -80,6 +80,17 @@ Choose a small set of product-specific devices and use them consistently:
 - A few distinctive component details that improve recognition or interaction.
 
 Do not add all of these merely to fill a checklist. A product may need only typography, a strong image and a precise layout. Every effect must have a functional, narrative or brand reason.
+
+### Apply negative direction deliberately
+
+A useful art direction states both what the product should feel like and what it must not resemble. Translate an owner's rejected references into testable anti-patterns; do not stop at adjectives such as "not generic" or "not too AI". Check the complete experience, not only the hero image:
+- Copy: claims, slogans, urgency, tone and AI language.
+- Imagery: subjects, poses, environment, editing, implied outcomes and provenance.
+- Composition: page sequence, sales conventions, hierarchy and density.
+- Visual effects: gradients, glows, glass, 3D motifs, badges and decorative overlays.
+- Interaction and motion: assistant-like behaviors, attention-grabbing animation and effects that imply capabilities that are not present.
+
+For FitMe, the owner has explicitly rejected AI-hype landing pages, generic supplement brands, intimidating bodybuilding brands and clinical health portals. That means a credible training product with a supportive human tone: show real product capability, believable training contexts and measured explanations. Do not replace those exclusions with a fashionable "anti-AI" template; design for the product and audience.
 
 ## 6. Make imagery specific and believable
 
