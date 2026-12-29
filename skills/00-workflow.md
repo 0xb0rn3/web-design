@@ -15,7 +15,7 @@ Before choosing anything visual, inspect the request, repository, real product a
 - Which existing visual decisions must be preserved?
 - What are the technical, brand, accessibility, privacy and performance constraints?
 
-Write a concise brief and a one-sentence visual thesis. The thesis must be specific to the product, not "modern, clean and premium".
+Write a concise brief and a one-sentence visual thesis. The thesis must be specific to the product, not "modern, clean and premium". Record both positive direction and explicit "must never feel like" exclusions. Treat owner-confirmed exclusions as constraints across copy, imagery, layout, color, effects and motion; do not reduce them to a mood-board note.
 
 ## 2. Audit and research the existing product
 
@@ -48,7 +48,7 @@ Implement against the tokens. Establish hierarchy and composition first, then ty
 
 ## 7. Anti-slop and craft review
 
-Run [03](03-anti-slop.md) and [08](08-craft.md). Remove unexamined defaults, repetitive section recipes, fake proof and prompt residue. Do not mechanically ban one font, color or component. Fix the cause, not a detector score.
+Run [03](03-anti-slop.md) and [08](08-craft.md). Remove unexamined defaults, repetitive section recipes, fake proof and prompt residue. Check the rendered work against the project's explicit exclusions as well as its visual thesis. Do not mechanically ban one font, color or component, and do not apply one brand's exclusions to unrelated brands. Fix the cause, not a detector score.
 
 ## 8. Motion pass
 
@@ -64,4 +64,4 @@ For significant work, select **one** detector from [11](11-visual-ai-tell-detect
 
 ## Definition of done
 
-The visual thesis is reflected in the rendered page · DESIGN.md governs implementation · no unexplained template repetition · truthful content and imagery · accessible and responsive in browser · motion is intentional and reduced-motion-safe · screenshots inspected · tests pass.
+The visual thesis and explicit brand exclusions are reflected in the rendered page · DESIGN.md governs implementation · no unexplained template repetition · truthful content and imagery · accessible and responsive in browser · motion is intentional and reduced-motion-safe · screenshots inspected · tests pass.
