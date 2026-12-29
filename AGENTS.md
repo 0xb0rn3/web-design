@@ -8,7 +8,7 @@
 
 ## Multiple sites, multiple identities
 
-When an owner has more than one product or site, read [14 · Multi-brand identity discovery](skills/14-multi-brand-identity-discovery.md) before redesigning. Interview the owner, audit each live site and create independent visual theses. Share accessibility, responsive, performance, privacy, content and testing standards—not a universal palette, hero, card recipe, type pairing, navigation or motion system. Do not treat one site's approved design as the template for its siblings.
+When an owner has more than one product or site, read [14 · Multi-brand identity discovery](skills/14-multi-brand-identity-discovery.md) before redesigning. Interview the owner, audit each live site and create independent visual theses. Share accessibility, responsive, performance, privacy, content and testing standards—not a universal palette, hero, card recipe, type pairing, navigation or motion system. Do not treat one site's approved design as the template for its siblings. Capture each brand's explicit "must never feel like" exclusions and enforce them across copy, imagery, composition, effects and motion. Exclusions stay brand-specific unless the owner explicitly makes them portfolio-wide.
 
 ## One design system for every surface
 
@@ -32,6 +32,7 @@ For native iOS, Android or cross-platform app screens, read [13 · Mobile app UI
 10. **Ship the craft, not just the layout.** 08 · Craft covers layout stability, nested radius, 44px targets, readable wrapping, tabular numbers, focus-visible and press feedback. Prove it in the browser.
 11. **Harden what handles accounts, data or money.** 09 · App hardening is conditional. Do not add backend infrastructure to a static site just to satisfy a checklist.
 12. **Use detectors as evidence, never as judges.** 11 · Visual AI-tell detection distinguishes browser scans, source scans, remote crawlers and subjective review. Record tool / rule-set versions, respect privacy, inspect false positives and never report a heuristic match as proof of AI authorship. Do not chase a score by replacing one cliché with another.
+13. **Owner-defined exclusions are binding.** Record explicit style, tone, imagery and interaction patterns the owner rejects; test the finished UI against them. Do not make unsupported AI claims or use hype language/effects to disguise missing product evidence. Keep product-specific exclusions in that product's brief and DESIGN.md; do not impose one brand's preferences on another. See 03 and 14.
 
 ## The loop
 
