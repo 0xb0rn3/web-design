@@ -8,10 +8,11 @@ This private reference contains plain-Markdown skills, a DESIGN.md methodology, 
 
 1. Read AGENTS.md — the contract for every design and web-UI task.
 2. Follow skills/00-workflow.md, selecting the relevant skill for each phase.
-3. Write or update the project's DESIGN.md from templates/DESIGN.md. It is the source of truth for visual tokens and reasoning.
-4. For substantial design work, create a visual thesis and explore distinct directions with 10 · Art direction.
-5. Before shipping, review 03 · Anti-slop, 05 · Playwright, and the relevant 06 · Compliance checks.
-6. Use 11 · Detector guidance only when it adds useful evidence. It is a tool guide, not a requirement to install or run every scanner.
+3. For an owner with multiple sites or products, read skills/14-multi-brand-identity-discovery.md and run the brand interview before committing visual directions.
+4. Write or update the project's DESIGN.md from templates/DESIGN.md. It is the source of truth for visual tokens and reasoning.
+5. For substantial design work, create a visual thesis and explore distinct directions with 10 · Art direction.
+6. Before shipping, review 03 · Anti-slop, 05 · Playwright, and the relevant 06 · Compliance checks.
+7. Use 11 · Detector guidance only when it adds useful evidence. It is a tool guide, not a requirement to install or run every scanner.
 
 ## The skills
 
@@ -31,12 +32,14 @@ This private reference contains plain-Markdown skills, a DESIGN.md methodology, 
 | 11 | Visual AI-tell detection | Current scanners, evidence quality, privacy and false positives |
 | 12 | High-craft micro-interactions | Ten optional spring-driven interaction patterns, implementation guidance and fallbacks |
 | 13 | Mobile app UI design | Native and cross-platform app hierarchy, navigation, platform geometry, touch, accessibility and device verification |
+| 14 | Multi-brand identity discovery | Owner interview, independent brand territories and anti-template governance across multiple sites |
 
 ## Repository structure
 
     AGENTS.md                  agent contract (read first)
-    skills/                    numbered design and engineering skills (00–12)
+    skills/                    numbered design and engineering skills (00–14)
     skills/13-mobile-app-ui.md mobile app UI design and device verification
+    skills/14-multi-brand-identity-discovery.md multi-site brand interview and identity separation
     templates/DESIGN.md        starter design-system document
     resources.md               credited source catalogue
     examples/arxos/            worked application of the system
@@ -50,5 +53,6 @@ This private reference contains plain-Markdown skills, a DESIGN.md methodology, 
 - An isolated font, color, gradient, card or shadow is not automatically a tell. Repetition without product reasoning matters.
 - The catalog evolves. Retire weak or stale signals; do not expand a permanent ban list.
 - Keep product evidence, licensing, privacy and accessibility intact while refining style.
+- Share accessibility, performance and engineering standards across sites; do not force unrelated brands into one visual template.
 
 Maintained under **Stingray Labs**. Add skills as actionable Markdown and credit external material. Do not vendor a third-party skill bundle without reviewing its license and scope.
