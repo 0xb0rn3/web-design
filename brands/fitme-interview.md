@@ -28,20 +28,33 @@ Interpretation to test in design exploration:
 
 This confirms audience breadth. It does not yet settle the exact site navigation, landing-page order, or which audience segment should receive the most prominent call to action.
 
+### 03 · First-visit journey
+
+**Answer:** Explore FitMe's features first, download the app second, then review the offline approach, followed by privacy details.
+
+Design implications to test:
+- Make feature exploration the first and clearest visitor action.
+- Give the download action a prominent next step after the product's capabilities are understood.
+- Explain how offline use works after the download path, without implying that an internet connection is required for ordinary app use unless verified.
+- Make privacy details easy to inspect and factual; do not bury or overstate them.
+- Preserve this order in the page's content hierarchy while keeping offline and privacy information straightforward to find.
+
+This is the owner's preferred visitor sequence, not permission to make unverified feature, offline or privacy claims.
+
 ## Open questions
 
 Ask one question at a time and update this file when the owner answers.
 
-1. **Primary action:** What should a first-time visitor do first — understand the app, download it, explore features, or inspect privacy / offline behavior?
-2. **Proof:** Which real product evidence should lead — app screens, workout / progress views, posture-analysis demonstrations, privacy details, or release history?
-3. **Imagery:** Should the site lead with real FitMe app screens, documentary training photography, diagrams, or a carefully chosen mix?
-4. **Brand exclusions:** What should FitMe never feel like (for example, a generic supplement brand, competitive bodybuilding site, clinical health portal, or AI hype landing page)?
-5. **Voice:** How much personality should the writing have — concise and technical, quietly encouraging, or more conversational?
+1. **Proof:** Which real product evidence should lead — app screens, workout / progress views, posture-analysis demonstrations, privacy details, or release history?
+2. **Imagery:** Should the site lead with real FitMe app screens, documentary training photography, diagrams, or a carefully chosen mix?
+3. **Brand exclusions:** What should FitMe never feel like (for example, a generic supplement brand, competitive bodybuilding site, clinical health portal, or AI hype landing page)?
+4. **Voice:** How much personality should the writing have — concise and technical, quietly encouraging, or more conversational?
 
 ## Design implications (provisional)
 
 - Use a dual register: instrument-grade clarity for metrics and product capability; warm, direct copy for guidance and onboarding.
 - Address beginners, experienced home-workout users and gym users through clear pathways without splitting them into separate brand identities.
+- Structure the journey as feature exploration first, download second, offline explanation third, and privacy detail fourth.
 - Let real app UI and verified capabilities carry credibility. Label roadmap items as planned rather than shipped.
 - Build a distinct FitMe composition and navigation pattern; do not borrow the same hero, card grid, or visual rhythm from MetaClean, ArxOS or Stingray Security Labs.
 - Keep mobile-first behavior, WCAG AA contrast, performance, reduced-motion support and honest privacy claims as shared quality requirements.
@@ -52,7 +65,7 @@ Ask one question at a time and update this file when the owner answers.
 |---|---|---|
 | First impression | Confirmed | Balanced performance-focused instrument + supportive coaching companion |
 | Primary audience | Confirmed | Beginners + experienced home-workout users + gym users |
-| First-visit action | Open | Ask owner |
+| First-visit journey | Confirmed | Features → download → offline approach → privacy |
 | Evidence / proof | Open | Ask owner |
 | Imagery | Open | Ask owner |
 | Exclusions | Open | Ask owner |
